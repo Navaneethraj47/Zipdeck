@@ -1,0 +1,21 @@
+# Certificates and keys
+*.pfx
+*.cer
+*.pem
+*.key
+*.p12
+
+# Signing helpers
+Sign-ZipDeck.bat
+Sign-ZipDeck.ps1
+
+# Installer (goes in Releases instead)
+ZipDeck-Setup.exe
+
+# Build output
+bin/
+obj/
+dist/
+node_modules/
+windows/Sign-ZipDeck.bat
+windows/Sign-ZipDeck.ps1

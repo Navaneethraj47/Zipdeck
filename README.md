@@ -7,7 +7,7 @@ file, so the space is reused.
 
 ## Install (Windows)
 
-1. Double-click **ZipDeck-Setup.exe**. Windows asks **"Do you want to allow this app to make
+1. Double-click **ZipDeck-Setup.exe**(it need to be buy from author). Windows asks **"Do you want to allow this app to make
    changes to your device?"**: click **Yes**. (ZipDeck installs for all users into
    `C:\Program Files\ZipDeck`, a folder normal programs cannot change.)
    The installer is not code-signed, so Windows will say "Unknown publisher", and SmartScreen may
